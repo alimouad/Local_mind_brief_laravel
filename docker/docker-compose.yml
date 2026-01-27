@@ -34,7 +34,7 @@ services:
     environment:
       POSTGRES_DB: local_mind
       POSTGRES_USER: mouad
-      POSTGRES_PASSWORD: mouad1411
+      POSTGRES_PASSWORD: mouad
     volumes:
       - pgdata:/var/lib/postgresql/data
     ports:
