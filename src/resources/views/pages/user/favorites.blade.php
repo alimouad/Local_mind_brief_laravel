@@ -58,7 +58,7 @@
                                 <a href="{{ route('question.view', $question->id) }}" class="text-xs font-extrabold text-primary hover:text-primaryDark transition-colors">
                                     View Discussion &rarr;
                                 </a>
-                                {{-- We could add a 'Remove' button here later --}}
+                            
                             </div>
                         </div>
                     </div>

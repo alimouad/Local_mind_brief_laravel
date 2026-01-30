@@ -31,7 +31,11 @@ class AuthController extends Controller
 
         if (Auth::attempt($user)) {
             $request->session()->regenerate();
-            return redirect()->route('home');
+            return match (auth()->user()->role) {
+                'ADMIN' => redirect()->intended(route('admin.home')),
+                'USER' => redirect()->intended(route('home')), // Specific student route
+                default => redirect()->intended(route('home')),
+            };
         }
         throw ValidationException::withMessages([
             'credentials' => 'Sorry, incorrect credentials',
@@ -52,7 +56,7 @@ class AuthController extends Controller
         ]);
 
         Auth::login($user);
-        return redirect()->route('login')->with('success','the account created successfully');
+        return redirect()->route('login')->with('success', 'the account created successfully');
     }
 
     public function logout(Request $request)

@@ -23,7 +23,7 @@
                     required
                     autofocus
                     placeholder="John Doe"
-                    class="block w-full px-4 py-3 rounded-xl border-gray-200 shadow-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 border transition-all duration-200 outline-none @error('name') border-red-500 @enderror"
+                    class="block w-full px-4 py-3 rounded-xl border-gray-200 shadow-sm focus:ring-2 focus:ring-primary focus:border-primary border transition-all duration-200 outline-none @error('name') border-red-500 @enderror"
                 >
             </div>
             @error('name')
@@ -41,7 +41,7 @@
                     value="{{ old('email') }}"
                     required
                     placeholder="name@company.com"
-                    class="block w-full px-4 py-3 rounded-xl border-gray-200 shadow-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 border transition-all duration-200 outline-none @error('email') border-red-500 @enderror"
+                    class="block w-full px-4 py-3 rounded-xl border-gray-200 shadow-sm focus:ring-2 focus:ring-primary focus:border-primary border transition-all duration-200 outline-none @error('email') border-red-500 @enderror"
                 >
             </div>
             @error('email')
@@ -59,7 +59,7 @@
                         name="password"
                         required
                         placeholder="••••••••"
-                        class="block w-full px-4 py-3 rounded-xl border-gray-200 shadow-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 border transition-all duration-200 outline-none @error('password') border-red-500 @enderror"
+                        class="block w-full px-4 py-3 rounded-xl border-gray-200 shadow-sm focus:ring-2 focus:ring-primary focus:border-primary border transition-all duration-200 outline-none @error('password') border-red-500 @enderror"
                     >
                 </div>
             </div>
@@ -73,7 +73,7 @@
                         name="password_confirmation"
                         required
                         placeholder="••••••••"
-                        class="block w-full px-4 py-3 rounded-xl border-gray-200 shadow-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 border transition-all duration-200 outline-none"
+                        class="block w-full px-4 py-3 rounded-xl border-gray-200 shadow-sm focus:ring-2 focus:ring-primary focus:border-primary border transition-all duration-200 outline-none"
                     >
                 </div>
             </div>
@@ -86,7 +86,7 @@
         <div class="pt-2">
             <button
                 type="submit"
-                class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-bold rounded-xl text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition-all duration-150 active:scale-[0.98] shadow-lg shadow-indigo-200"
+                class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-bold rounded-xl text-white bg-primary hover:bg-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary transition-all duration-150 active:scale-[0.98] shadow-lg shadow-indigo-200"
             >
                 Create account
             </button>
@@ -94,7 +94,7 @@
 
         <p class="text-center text-sm text-gray-500 pt-4">
             Already have an account? 
-            <a href="{{ route('login') }}" class="font-bold text-indigo-600 hover:text-indigo-500 transition-colors">
+            <a href="{{ route('login') }}" class="font-bold text-primary hover:text-primary transition-colors">
                 Sign in
             </a>
         </p>
