@@ -42,7 +42,7 @@
         <x-sidebar-link 
             href="/admin/users"
             icon="star"
-            label="users"
+            label="Users"
             :active="request()->is('admin/users*')"
         />
 
